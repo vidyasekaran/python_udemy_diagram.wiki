@@ -5,7 +5,7 @@
 
 2. Install python by double clicking in 1.
 
-3. We are going to use Jypter notebooks to learn 
+3. We are going to use Jypter to work with python
 
-4. 
+4 . once python is installed double click on the same and you would see options to run some many other softwares.
 
